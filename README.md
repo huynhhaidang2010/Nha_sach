@@ -114,3 +114,5 @@
 25/11/2026- tạo được nút thông báo, trong thông báo có sự kiện và xong phần chỉnh sửa thông tin người dùng hiện tại
 
 26/11-27/11/2026 - Nghỉ giữ sức 
+
+28/11/-4/12/2026 - Nâng cấp giáo diện cho ứng dụng 
