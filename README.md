@@ -118,3 +118,5 @@
 28/11/-4/12/2026 - Nâng cấp giáo diện cho ứng dụng 
 
 5/12-11/12/2026 - Điều chỉnh và sửa xoá cho phần ứng dụng
+
+6/12-27/12/2026 - hoàn thiện bài làm và thi kết thúc môn
